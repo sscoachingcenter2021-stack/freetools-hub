@@ -25,3 +25,8 @@ MAINTENANCE:
 
 HOSTING:
 The website is published using GitHub Pages from the main branch and repository root. A custom domain is optional.
+
+
+Unit Converter
+- unit-converter.html provides length, weight/mass and temperature conversion.
+- unit-converter.js performs conversions in the visitor's browser without external libraries.
