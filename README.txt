@@ -8,6 +8,7 @@ Pages and tools:
 - age-calculator.html + age.js: age calculator and usage guide
 - percentage-calculator.html + percentage.js: percentage calculator and formula guide
 - discount-calculator.html + discount.js: discount calculator and savings guide
+- unit-converter.html + unit-converter.js: length, weight and temperature converter
 - about.html: About page
 - contact.html: Contact page
 - privacy.html: Privacy Policy
@@ -25,8 +26,3 @@ MAINTENANCE:
 
 HOSTING:
 The website is published using GitHub Pages from the main branch and repository root. A custom domain is optional.
-
-
-Unit Converter
-- unit-converter.html provides length, weight/mass and temperature conversion.
-- unit-converter.js performs conversions in the visitor's browser without external libraries.
