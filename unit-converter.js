@@ -83,8 +83,9 @@ document.getElementById('convert').addEventListener('click', () => {
   let converted;
 
   if (category.value === 'temperature') {
-    if (from === 'k' && value < 0) {
-      error.textContent = 'Temperature in Kelvin cannot be below absolute zero.';
+    const celsius = from === 'c' ? value : from === 'f' ? (value - 32) * 5 / 9 : value - 273.15;
+    if (celsius < -273.15) {
+      error.textContent = 'Temperature cannot be below absolute zero (-273.15 °C).';
       return;
     }
     converted = convertTemperature(value, from, to);
