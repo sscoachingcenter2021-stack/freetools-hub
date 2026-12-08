@@ -7,6 +7,7 @@ Pages and tools:
 - index.html: homepage and tool directory
 - age-calculator.html + age.js: age calculator and usage guide
 - percentage-calculator.html + percentage.js: percentage calculator and formula guide
+- discount-calculator.html + discount.js: discount calculator and savings guide
 - about.html: About page
 - contact.html: Contact page
 - privacy.html: Privacy Policy
