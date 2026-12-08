@@ -1,22 +1,26 @@
-FREETOOLS HUB — STARTER WEBSITE
+FREETOOLS HUB
 
-Included:
-- index.html: home page
-- age-calculator.html + age.js: working age calculator
-- percentage-calculator.html + percentage.js: working percentage calculator
-- about.html, contact.html, privacy.html, disclaimer.html
+Live website:
+https://sscoachingcenter2021-stack.github.io/freetools-hub/
+
+Pages and tools:
+- index.html: homepage and tool directory
+- age-calculator.html + age.js: age calculator and usage guide
+- percentage-calculator.html + percentage.js: percentage calculator and formula guide
+- about.html: About page
+- contact.html: Contact page
+- privacy.html: Privacy Policy
+- disclaimer.html: Disclaimer
+- robots.txt: crawler instructions
+- sitemap.xml: public page sitemap
 - styles.css: responsive styling
 
-BEFORE PUBLICATION:
-1. Replace YOUR-EMAIL@example.com in contact.html with an email address you control.
-2. Review and customize privacy.html and disclaimer.html for your actual services and jurisdiction.
-3. Test all pages on mobile and desktop.
-4. Add your own original content and verify tool calculations.
-5. Do not add advertising/affiliate tracking until the relevant disclosures and privacy information are accurate.
+MAINTENANCE:
+1. Keep the contact email on the Contact, Privacy and Disclaimer pages current.
+2. Update the Privacy Policy before enabling analytics, advertising, embedded third-party services or affiliate tracking.
+3. Check calculator outputs and all pages after code changes, on desktop and mobile.
+4. Add genuinely useful, original content before applying to advertising programs. Do not publish empty/placeholder tool pages.
+5. Submit the sitemap in Google Search Console after verifying ownership of the site.
 
-FREE HOSTING OPTION — GITHUB PAGES:
-1. Open repository Settings → Pages.
-2. Choose Deploy from a branch, select main and /(root), then Save.
-3. Wait for GitHub Pages to publish and use the URL shown in Settings → Pages.
-
-A custom domain is optional and costs money; this project does not require one to start.
+HOSTING:
+The website is published using GitHub Pages from the main branch and repository root. A custom domain is optional.
