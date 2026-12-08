@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sscoachingcenter2021-stack.github.io/freetools-hub/sitemap.xml
