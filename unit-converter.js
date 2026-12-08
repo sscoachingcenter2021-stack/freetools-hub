@@ -63,10 +63,11 @@ function convertTemperature(value, from, to) {
 
 function format(value) {
   if (Object.is(value, -0)) value = 0;
-  return Number(value.toFixed(6)).toLocaleString(undefined, { maximumFractionDigits: 6 });
+  return new Intl.NumberFormat(undefined, { maximumFractionDigits: 6 }).format(value);
 }
 
 category.addEventListener('change', populateUnits);
+
 document.getElementById('convert').addEventListener('click', () => {
   error.textContent = '';
   result.hidden = true;
